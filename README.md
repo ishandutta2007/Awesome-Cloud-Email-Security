@@ -8,7 +8,7 @@
 
 ![Awesome Cloud Email Security Banner](assets/banner.svg)
 
-<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> [![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/network/members) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> [![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/network/members) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -165,6 +165,18 @@ Sorted by GitHub star count (descending). Click any star badge to view the repos
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new Cloud Email Security platform, ICES engine, or open-source repository.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Email-Security&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Email-Security&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Email Security**! If you find this repository helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your security and engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ## ⚖️ Disclaimer
 
