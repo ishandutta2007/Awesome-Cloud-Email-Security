@@ -6,21 +6,9 @@
 
 <div align="center">
 
+![Awesome Cloud Email Security Banner](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> [![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Email-Security?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Cloud-Email-Security/network/members) [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
 </div>
 
@@ -114,7 +102,7 @@ This repository tracks the modern cloud email security landscape across two dist
 
 
 
-> The global Cloud Email Security market exceeds **$5.4 billion+** in 2026 and is projected to surpass **$11.8 billion by 2033** (**11.9%+ CAGR**), accelerated by generative AI phishing campaigns and Microsoft 365 / Google Workspace API adoption. Enterprise giants (**Proofpoint**, **Mimecast**, **Cloudflare Area 1**, **Check Point Avanan**, **Barracuda**) and behavioral/zero-trust innovators (**Abnormal Security**, **Material Security**, **Sublime Security**, **Tessian**, **Ironscales**) anchor commercial defense, while open-source engines (**Rspamd**, **Sublime Platform**, **Gophish**, **parsedmarc**, **SpamAssassin**) empower security teams to build transparent, self-hosted email security pipelines.
+> The global Cloud Email Security market exceeds **$5.4 billion+** in 2026 and is projected to surpass **$11.8 billion by 2033** (**11.9%+ CAGR**), driven by generative AI phishing, Business Email Compromise (BEC), and Microsoft 365 / Google Workspace API adoption. The sector is **moderately fragmented**—no single vendor holds a winner-take-all monopoly—with competition split between enterprise Secure Email Gateways (SEGs), API-native Integrated Cloud Email Security (ICES) platforms, and specialized DMARC/human-layer vendors, alongside steady M&A consolidation.
 
 
 
@@ -149,3 +137,35 @@ Below is a detailed comparison of commercial Cloud Email Security, ICES, and Zer
 | **[Material Security](https://material.security)** | **$1.1B Valuation** ($166M+ raised, Series C unicorn; a16z backed) | 🔐 Zero-Trust cloud workspace security protecting sensitive emails at rest via MFA-gated message redaction, phishing triage, and posture management. | Deep API integration with Google Workspace and Microsoft 365 | **$4.00/seat/month** starting tier (Email Security module; $7.00+/seat/month for full Workspace Posture) | **14-day free trial**: Guided workspace posture audit & phishing triage evaluation for up to 500 seats |
 
 | **[Tessian (Acquired by Proofpoint)](https://tessian.com)** | **~$500M+ Acquisition Scale** (Acquired by Proofpoint) | 🔍 Human Layer Security platform preventing inbound spear-phishing as well as outbound misdirected emails and accidental data exfiltration. | Native API integration for Microsoft 365 and Google Workspace | **$4.50/user/month** starting tier (Defender/Guardian modules; bundled in Proofpoint Human-Centric tiers) | **30-day free trial**: Misdirected email & spear-phishing risk assessment for up to 250 mailboxes |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers:
+
+| Repository | Stars | Category | Key Capabilities |
+|:---|:---|:---|:---|
+| **[Gophish](https://github.com/gophish/gophish)** | [![GitHub Stars](https://img.shields.io/github/stars/gophish/gophish?style=social&color=white)](https://github.com/gophish/gophish/stargazers) | 🎣 Phishing Simulation | Open-source phishing framework for security awareness training, campaign tracking, and credential-harvesting simulations. |
+| **[Mailu](https://github.com/Mailu/Mailu)** | [![GitHub Stars](https://img.shields.io/github/stars/Mailu/Mailu?style=social&color=white)](https://github.com/Mailu/Mailu/stargazers) | 🐳 Containerized Mail Suite | Simple, full-featured Docker-based mail server with built-in Rspamd antispam, antivirus, and DKIM/DMARC support. |
+| **[Rspamd](https://github.com/rspamd/rspamd)** | [![GitHub Stars](https://img.shields.io/github/stars/rspamd/rspamd?style=social&color=white)](https://github.com/rspamd/rspamd/stargazers) | ⚡ High-Speed Spam Filtering | Fast, modular C/Lua spam filtering system with neural networks, fuzzy hashing, SPF/DKIM/DMARC, and ratelimiting. |
+| **[Haraka](https://github.com/haraka/Haraka)** | [![GitHub Stars](https://img.shields.io/github/stars/haraka/Haraka?style=social&color=white)](https://github.com/haraka/Haraka/stargazers) | 🚀 Node.js SMTP Server | High-performance, plugin-driven SMTP server designed for scalable inbound/outbound email filtering and security gateways. |
+| **[Modoboa](https://github.com/modoboa/modoboa)** | [![GitHub Stars](https://img.shields.io/github/stars/modoboa/modoboa?style=social&color=white)](https://github.com/modoboa/modoboa/stargazers) | 🖥️ Mail Hosting & Admin | Open-source mail hosting and management platform featuring webmail, Amavis/SpamAssassin integration, and DMARC reporting. |
+| **[Sublime Platform](https://github.com/sublime-security/sublime-platform)** | [![GitHub Stars](https://img.shields.io/github/stars/sublime-security/sublime-platform?style=social&color=white)](https://github.com/sublime-security/sublime-platform/stargazers) | 🛡️ Detection-as-Code (ICES) | Programmable email security platform using Message Query Language (MQL) rules to detect phishing, BEC, and payloadless attacks. |
+| **[parsedmarc](https://github.com/domainaware/parsedmarc)** | [![GitHub Stars](https://img.shields.io/github/stars/domainaware/parsedmarc?style=social&color=white)](https://github.com/domainaware/parsedmarc/stargazers) | 📊 DMARC Analytics | Python-based DMARC aggregate & forensic report parser with Elasticsearch/OpenSearch, Grafana, and Splunk dashboards. |
+| **[Apache SpamAssassin](https://github.com/apache/spamassassin)** | [![GitHub Stars](https://img.shields.io/github/stars/apache/spamassassin?style=social&color=white)](https://github.com/apache/spamassassin/stargazers) | 🧹 Classic Spam Filter | Mature, extensible open-source spam filter using Bayesian classification, DNSBLs, header analysis, and URI blocklists. |
+| **[OpenDKIM](https://github.com/trusteddomainproject/OpenDKIM)** | [![GitHub Stars](https://img.shields.io/github/stars/trusteddomainproject/OpenDKIM?style=social&color=white)](https://github.com/trusteddomainproject/OpenDKIM/stargazers) | 🔐 DKIM Signing & Verification | Open-source milter and library implementing DomainKeys Identified Mail (DKIM) signing and cryptographic verification. |
+| **[OpenDMARC](https://github.com/trusteddomainproject/OpenDMARC)** | [![GitHub Stars](https://img.shields.io/github/stars/trusteddomainproject/OpenDMARC?style=social&color=white)](https://github.com/trusteddomainproject/OpenDMARC/stargazers) | 🛡️ DMARC Policy Enforcement | Open-source milter for evaluating inbound DMARC policies (`p=none`, `p=quarantine`, `p=reject`) and generating aggregate reports. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add a new Cloud Email Security platform, ICES engine, or open-source repository.
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and feature sets are compiled from publicly available sources and may change over time. Always verify current enterprise licensing directly with the vendor.
